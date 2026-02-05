@@ -1,0 +1,78 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100"></RowDefinition>
+            <RowDefinition Height="50"></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <TextBox HorizontalContentAlignment="Right" Grid.ColumnSpan="3" FontSize="72"></TextBox>
+        <Grid x:Name="mButtons" Grid.Row="1" Grid.ColumnSpan="3">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Label Content="MC"></Label>
+            <Label Content="MR" Grid.Column="1"></Label>
+            <Label Content="M+" Grid.Column="2"></Label>
+            <Label Content="M-" Grid.Column="3"></Label>
+            <Label Content="MS" Grid.Column="4"></Label>
+            <Label Content="M" Grid.Column="5"></Label>
+        </Grid>
+        <Grid Grid.Row="2" Grid.ColumnSpan="3">
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Button Margin="3" Content="%" Grid.Column="0"></Button>
+            <Button Margin="3" Content="1/x" Grid.Row="1"></Button>
+            <Button Margin="3" Content="7" Grid.Row="2"></Button>
+            <Button Margin="3" Content="4" Grid.Row="3"></Button>
+            <Button Margin="3" Content="1" Grid.Row="4"></Button>
+            <Button Margin="3" Content="+/-" Grid.Row="5"></Button>
+            <Button Margin="3" Content="CE" Grid.Column="1"></Button>
+            <Button Margin="3" Content="X2" Grid.Row="1" Grid.Column="1"></Button>
+            <Button Margin="3" Content="8" Grid.Row="2" Grid.Column="1"></Button>
+            <Button Margin="3" Content="5" Grid.Row="3" Grid.Column="1"></Button>
+            <Button Margin="3" Content="2" Grid.Row="4" Grid.Column="1"></Button>
+            <Button Margin="3" Content="0" Grid.Row="5" Grid.Column="1"></Button>
+            <Button Margin="3" Content="C" Grid.Row="0" Grid.Column="2"></Button>
+            <Button Margin="3" Content="2/x" Grid.Row="1" Grid.Column="2"></Button>
+            <Button Margin="3" Content="9" Grid.Row="2" Grid.Column="2"></Button>
+            <Button Margin="3" Content="6" Grid.Row="3" Grid.Column="2"></Button>
+            <Button Margin="3" Content="3" Grid.Row="4" Grid.Column="2"></Button>
+            <Button Margin="3" Content="." Grid.Row="5" Grid.Column="2"></Button>
+            <Button Margin="3" Content="DELETE" Grid.Row="0" Grid.Column="3"></Button>
+            <Button Margin="3" Content="/" Grid.Row="1" Grid.Column="3"></Button>
+            <Button Margin="3" Content="X" Grid.Row="2" Grid.Column="3"></Button>
+            <Button Margin="3" Content="-" Grid.Row="3" Grid.Column="3"></Button>
+            <Button Margin="3" Content="+" Grid.Row="4" Grid.Column="3"></Button>
+            <Button Margin="3" Content="=" Grid.Row="5" Grid.Column="3"></Button>
+        </Grid>
+    </Grid>
+</Window>
